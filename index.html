@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Projects</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- MAIN WEBSITE CONTAINER -->
+    <div class="main_container">
+
+    <!-- SHOWROOM HEADER BACKGROUND -->
+     <div class="showroom_banner">
+        
+    <!-- WEB LOGO / BRAND -->   
+    <header id="home">
+      <div class="header_top">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <a href="#">
+                <img src="image/DevMaynard2.png" alt="DevMaynard W. Beroña">
+            </a>
+        </div>
+
+        <div class="prestige_brand">
+
+            <div class="prestige_emblem">
+                <img src="image/prestige-emblem.webp" alt="Prestige Motors Emblem">
+            </div>
+
+            <div class="prestige_text">
+                <h2>PRESTIGE MOTORS</h2>
+                <p>LUXURY • PERFORMANCE • EXCELLENCE</p>
+            </div>
+            
+        </div>
+
+        <!-- HAMBURGER MENU -->
+         <button class="menu_toggle" id="menu_toggle"
+                 aria-label="Open navigation"
+                 aria-expanded="false">
+              ☰
+         </button>
+
+    <!-- MAIN NAVIGATION -->
+        <nav>
+            <a href="#">Home</a>
+            <a href="#product">Product</a>
+            <a href="yearly-interest.html" target="_blank" rel="noopener noreferrer">Yearly Interest</a>
+            <a href="monthly-interest.html" target="_blank" rel="noopener noreferrer">Monthly Interest</a>
+            <a href="#currency">Currency</a>
+        </nav>
+
+     </div>
+    </header>
+        <!-- MAIN PAGE TITLE -->
+    <h1 class="main_title">LUXURY CARS</h1>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- LIGHT SECTION -->
+         <section id="lightbox">
+            <h2>PREMIUM</h2>
+
+        <div class="gallery_layout">
+
+                <!-- LEFT DESIGN CARD -->
+                 <div class="gallery_design">
+                    <p>AUTOMOTIVE / 001</p>
+                    <h3 class="animated_words">
+                        <span>POWER</span>
+                        <span>PRECISION</span>
+                        <span>PERFORMANCE</span>
+                        <span>ENGINEERED</span>
+                        <span>EXCELLENCE</span> 
+                    </h3>  
+                    <span class="design_line"></span>
+                 </div>
+
+
+            <div class="carousel_container">
+
+                    <div class="carousel_track">
+
+                        <div class="carousel_slide">
+                            <img src="image/car1.jpg" alt="Luxury Sports Car 1" data-caption="PORSCHE Panamera Turbo">
+                        </div>
+
+                        <div class="carousel_slide">
+                            <img src="image/car2.jpg" alt="Luxury Sports Car 2" data-caption="BLACK Mamba">
+                        </div>
+
+                        <div class="carousel_slide">
+                            <img src="image/car3.jpg" alt="Luxury Sports Car 3" data-caption="Bumble BEE">
+                        </div>
+
+                        <div class="carousel_slide">
+                            <img src="image/car4.jpg" alt="Luxury Sports Car 4" data-caption="RED Carpet">
+                        </div>
+
+                        <div class="carousel_slide">
+                            <img src="image/car5.jpg" alt="Luxury Sports Car 5" data-caption="Charcoalcool ORANGE">
+                        </div>
+
+                        <div class="carousel_slide">
+                            <img src="image/car6.jpg" alt="Luxury Sports Car 6" data-caption="WHITE rider">
+                        </div>
+
+                        <div class="carousel_slide">
+                            <img src="image/car7.jpg" alt="Luxury Sports Car 7" data-caption="GRAY Stinger">
+                        </div>
+
+                    </div>
+
+                                            
+                    <button class="carousel_btn prev_btn" id="prev_btn">&#10094</button>
+
+                    <button class="carousel_btn next_btn" id="next_btn">&#10095</button>
+
+                    <p class="carousel_caption" id="carousel_caption"></p>
+
+                    <p class="carousel_counter" id="carousel_counter">01 / 07</p>
+
+                </div>
+
+
+                <!-- RIGHT DESIGN CARD -->
+                 <div class="gallery_design">
+                    <p>THE COLLECTION / 007</p>
+                    <h3 class="animated_words">
+                        <span>BUILT</span>
+                        <span>TO</span>
+                        <span>PERFORM</span>
+                        <span>BEYOND</span>
+                        <span>LIMITS</span>
+                    </h3>
+                    <span class="design_line"></span>
+        </div>
+                 
+            </div>
+
+        <!-- LIGHTBOX POPUP -->
+            <div class="popup" id="popup">
+                <span class="close_btn" id="close_btn">&times;</span>
+                <img id="popup_img" src="" alt="Enlarge Car Image">
+                <p class="popup_caption" id="popup_caption"></p>
+            </div>
+
+         </section>
+
+        </div>
+
+        <!-- PRODUCT SECTION -->
+         <section id="product">
+            <h2>Product</h2>
+            <div class="product_grid">
+
+                <!-- PORSCHE 911 CARRERA -->
+             <div class="product_card" data-price="12500000">
+                <div class="image_zoom">
+                    <img src="image/porsche-911.webp" alt="Porsche 911 Carrera">
+                </div>
+                    <h3 class="product_name">Porsche 911 Carrera</h3>
+                <p class="product_price">₱12,500,000.00</p>
+
+                <div class="quantity_control">
+                    <button class="decreaseBtn">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increaseBtn">+</button>
+                </div>
+
+                <button class="checkout_btn">Checkout</button>
+            </div>
+
+                <!-- MERCEDES-AMG GT -->
+             <div class="product_card" data-price="15000000">
+                <div class="image_zoom">
+                    <img src="image/mercedes-amg-gt.webp" alt="Mercedes-AMG GT">
+                </div>
+                    <h3 class="product_name">Mercedes-AMG GT</h3>
+                <p class="product_price">₱15,000,000.00</p>
+
+                <div class="quantity_control">
+                    <button class="decreaseBtn">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increaseBtn">+</button>
+                </div>
+
+                <button class="checkout_btn">Checkout</button>
+            </div>
+
+            <!-- BMW M4 Competition -->
+             <div class="product_card" data-price="8500000">
+                <div class="image_zoom">
+                    <img src="image/bmw-m4.webp" alt="BMW M4 Competition">
+                </div>
+                    <h3 class="product_name">BMW M4 Competition</h3>
+                <p class="product_price">₱8,500,000.00</p>
+
+                <div class="quantity_control">
+                    <button class="decreaseBtn">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increaseBtn">+</button>
+                </div>
+
+                <button class="checkout_btn">Checkout</button>
+            </div>
+
+            <!-- LAMBORGHINI HURACÁN -->
+             <div class="product_card" data-price="25000000">
+                <div class="image_zoom">
+                    <img src="image/lamborghini-huracan.webp" alt="Lamborghini Huracán">
+                </div>
+                    <h3 class="product_name">Lambhorghini Huracán</h3>
+                <p class="product_price">₱25,000,000.00</p>
+
+                <div class="quantity_control">
+                    <button class="decreaseBtn">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increaseBtn">+</button>
+                </div>
+
+                <button class="checkout_btn">Checkout</button>
+            </div>
+
+             <!-- FERARRI 488 GTB -->
+             <div class="product_card" data-price="22000000">
+                <div class="image_zoom">
+                    <img src="image/ferrari-488.webp" alt="Ferrari 488 GTB">
+                </div>
+                    <h3 class="product_name">Ferrari 488 GTB</h3>
+                <p class="product_price">₱22,000,000.00</p>
+
+                <div class="quantity_control">
+                    <button class="decreaseBtn">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increaseBtn">+</button>
+                </div>
+
+                <button class="checkout_btn">Checkout</button>
+            </div>
+
+            <!-- AUDI R8 -->
+             <div class="product_card" data-price="18000000">
+                <div class="image_zoom">
+                    <img src="image/audi-r8.webp" alt="Audi R8">
+                </div>
+                    <h3 class="product_name">Audi R8</h3>
+                <p class="product_price">₱18,000,000.00</p>
+
+                <div class="quantity_control">
+                    <button class="decreaseBtn">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increaseBtn">+</button>
+                </div>
+
+                <button class="checkout_btn">Checkout</button>
+            </div>
+
+            <!-- MCLAREN 720S -->
+             <div class="product_card" data-price="23000000">
+                <div class="image_zoom">
+                    <img src="image/mclaren-720s.webp" alt="McLaren 720S">
+                </div>
+                    <h3 class="product_name">McLaren 720S</h3>
+                <p class="product_price">₱23,000,000.00</p>
+
+                <div class="quantity_control">
+                    <button class="decreaseBtn">-</button>
+                    <span class="quantity">1</span>
+                    <button class="increaseBtn">+</button>
+                </div>
+
+                <button class="checkout_btn">Checkout</button>
+            </div>
+
+
+            </div>
+         </section>
+
+        <!-- CURRENCY CONVERTER SECTION -->
+         <section id="currency">
+            <h2>Currency Converter</h2>
+
+                    <div class="currency_layout">
+
+                        <!-- LEFT PROMOTIONAL PANEL -->
+                         <div class="currency_promo">
+
+                            <div class="promo_content">
+
+                                <p class="promo_label">PRESTIGE MOTORS EXCHANGE</p>
+
+                                <h3>GLOBAL REACH.<br>PREMIUM EXPERIENCE</h3>
+
+                                <p>
+                                    Explore international currencies and discover
+                                    exchange values for your next automotive investment.
+                                </p>
+
+                                <span>DRIVE BEYOND BORDERS.</span>
+
+                            </div>
+
+                         </div>
+
+                         <!-- RIGHT CURRENCY CONVERTER -->
+                          <div class="currency_container">
+
+                            <!-- CURRENCY HEADER -->
+                             <div class="currency_header">
+
+                        <img src="image/prestige-emblem.webp" alt="Prestige Motors Emblem">
+
+                        <h3>GLOBAL CURRENCY EXCHANGE</h3>
+
+                        <p>Convert currencies for your next luxury purchase.</p>
+
+                    </div>
+
+                    <label for="amount">Amount</label>
+                    <input type="number" id="amount" placeholder="Enter amount">
+
+                    <label for="fromCurrency">From Currency</label>
+                    <select id="fromCurrency">
+                        <option value="PHP">Philippine Peso (PHP)</option>
+                        <option value="USD">US Dollar (USD)</option>
+                        <option value="EUR">Euro (EUR)</option>
+                        <option value="GBP">British Pound (GBP)</option>
+                        <option value="JPY">Japanese Yen (JPY)</option>
+                        <option value="KRW">South Korean Won (KRW)</option>
+                        <option value="SGD">Singapore Dollar (SGD)</option>
+                        <option value="AUD">Australian Dollar (AUD)</option>
+                        <option value="CAD">Canadian Dollar (CAD)</option>
+                    </select>
+
+                    <label for="toCurrency">To Currency</label>
+                    <select id="toCurrency">
+                        <option value="USD">US Dollar (USD)</option>
+                        <option value="PHP">Philippine Peso (PHP)</option>
+                        <option value="EUR">Euro (EUR)</option>
+                        <option value="GBP">British Pound (GBP)</option>
+                        <option value="JPY">Japanese Yen (JPY)</option>
+                        <option value="KRW">South Korean Won (KRW)</option>
+                        <option value="SGD">Singapore Dollar (SGD)</option>
+                        <option value="AUD">Australian Dollar (AUD)</option>
+                        <option value="CAD">Canadian Dollar (CAD)</option>
+                    </select>
+
+                    <button id="convertBtn">Convert Currency</button>
+
+                    <p id="conversionResult"></p>
+
+                    </div>
+
+                </div>
+
+         </section>
+
+    </main>
+
+    </div>
+
+     <!-- TOAST NOTIFICATION -->
+     <div id="toast">
+        <p id="toast_message"></p>
+     </div>
+
+    <script src="js/script.js"></script>
+
+    <footer>
+        <p>&copy; 2026 Maynard. All rights reserved.</p>
+    </footer>
+</body>
+</html>

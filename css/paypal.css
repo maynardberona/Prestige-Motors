@@ -1,0 +1,67 @@
+
+/* ===== PAGE FOUNDATION ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F7FA;
+    color: #1E293B;
+    padding: 25px;
+}
+
+/* ===== PAYMENT CONTAINER ===== */
+.payment_container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.payment_container h1 {
+    font-size: 28px;
+    color: #172033;
+    margin-bottom: 10px;
+}
+
+.payment_container > p {
+    color: #64748B;
+    margin-bottom: 20px;
+}
+
+.payment_container p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.payment_container strong {
+    color: #172033;
+}
+
+.payment_container span {
+    font-weight: 600;
+}
+
+/* ===== PAYMENT BUTTON ===== */
+
+#payNowBtn {
+    width: 100%;
+    background-color: #172033;
+    color: #FFFFFF;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#payNowBtn:hover {
+    background-color: #28A745;
+}

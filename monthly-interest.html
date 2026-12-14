@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monthly Interest</title>
+    <link rel="stylesheet" href="css/monthly-interest.css">
+</head>
+<body>
+
+    <!-- MONTHLY INTEREST ESTIMATOR -->
+     <div class="yearly_container">
+
+        <h1>Car Financing</h1>
+        <p>Explore your estimated financing options.</p>
+
+        <div class="car_selection">
+
+            <label for="carSelect">Select Your Vehicle</label>
+
+            <select id="carSelect">
+                <option value="">Choose a vehicle</option>
+            </select>
+
+        </div>
+
+        <div class="car_preview">
+
+            <img id="carImage" src="" alt="Selected Vehicle">
+
+            <h2 id="carName"></h2>
+
+            <p id="carPrice"></p>
+
+        </div>
+
+            <!-- Financing details -->
+        <div class="financing_details">
+
+            <label for="downPayment">Down Payment (₱)</label>
+            <input type="number" id="downPayment" placeholder="Enter down Payment">
+
+            <label for="loanYears">Loan Term (Years)</label>
+            <select id="loanYears">
+                <option value="">Select loan term</option>
+                <option value="1">1 Year</option>
+                <option value="2">2 Years</option>
+                <option value="3">3 Years</option>
+                <option value="4">4 Years</option>
+                <option value="5">5 Years</option>
+            </select>
+
+            <p>Annual Interest Rate: <strong>10%</strong></p>
+
+            <button id="calculateBtn">Estimate Financing</button>
+
+        </div>
+
+            <!-- Financing Results -->
+        <div id="financingResult">
+
+            <h2>Financing Summary</h2>
+
+            <p id="loanAmount">Loan Amount: ₱0.00</p>
+            <p id="interestAmount">Total Interest: ₱0.00</p>
+            <p id="totalAmount">Total Amount Payable: ₱0.00</p>
+            <p id="monthlyPayment">Estimated Monthly Payment: ₱0.00</p>
+
+        </div>
+
+     </div>
+    
+
+    <script src="js/monthly-interest.js"></script>
+</body>
+</html>

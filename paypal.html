@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paypal</title>
+    <link rel="stylesheet" href="css/paypal.css">
+</head>
+<body>
+
+    <div class="payment_container">
+        <h1>Payment Details</h1>
+        <p>Complete your payment below</p>
+
+        <p>
+            <strong>Product:</strong>
+            <span id="productName"></span>
+        </p>
+
+        <p>
+            <strong>Quntity:</strong>
+            <span id="quantity"></span>
+        </p>
+
+        <p>
+            <strong>Total Price:</strong>
+            <span id="totalPrice"></span>
+        </p>
+
+        <button type="button" id="payNowBtn">Pay Now</button>
+    </div>
+    
+    <script src="js/paypal.js"></script>
+</body>
+</html>
